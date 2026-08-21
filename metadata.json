@@ -1,0 +1,6 @@
+{
+  "name": "Karyana Store Manager",
+  "description": "Complete offline Karyana Store management application with multi-language support (English, Urdu RTL, Roman Urdu), POS, Inventory, Customer & Supplier Khata, Expenses, Cash Management, Reports, and Backup & Restore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
